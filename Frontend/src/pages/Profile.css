@@ -1,0 +1,84 @@
+.profile-page {
+  padding: 2rem 0;
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.profile-page .container {
+  position: relative;
+  z-index: 10;
+}
+
+.profile-section {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.profile-section h2 {
+  color: var(--accent-primary);
+  margin-bottom: 0.75rem;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.profile-section > p {
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.profile-form,
+.profile-view {
+  padding: 2rem;
+}
+
+.profile-view h3,
+.profile-form h3 {
+  color: var(--accent-primary);
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+}
+
+.profile-details p {
+  margin-bottom: 0.75rem;
+  color: var(--text-light);
+}
+
+.profile-details strong {
+  color: var(--accent-primary);
+  margin-right: 0.5rem;
+}
+
+.profile-form .form-group {
+  margin-bottom: 1.25rem;
+}
+
+.preview-face {
+  max-width: 200px;
+  border-radius: 12px;
+  margin: 1rem 0;
+  display: block;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.form-actions .btn {
+  flex: 1;
+}
+
+.video-container {
+  margin: 1rem 0;
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 400px;
+}
+
+.video-container .camera-video {
+  width: 100%;
+  display: block;
+}

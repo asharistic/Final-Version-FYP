@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+.pythonlibs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+temp/
+tmp/
+
+# Environment variables
+.env
+.env.local
+
+# Project specific
+backend/voting_system.db
+uv.lock
+
+# Node modules
+node_modules/
+Frontend/node_modules/
+
+# Local state/cache
+.local/
+*.bin
+
+# Build outputs
+Frontend/dist/
+Frontend/build/

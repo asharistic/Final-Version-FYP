@@ -1,0 +1,102 @@
+.results-page {
+  padding: 2rem 0;
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.results-page .container {
+  position: relative;
+  z-index: 10;
+}
+
+.results-section {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.results-section h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  color: var(--accent-primary);
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+
+.results-section > p {
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.results-card {
+  padding: 2rem;
+}
+
+.results-header h3 {
+  color: var(--accent-primary);
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+}
+
+.result-item {
+  margin-bottom: 1.5rem;
+}
+
+.result-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.result-rank {
+  font-weight: 700;
+  color: var(--accent-secondary);
+  min-width: 2rem;
+}
+
+.result-name {
+  flex: 1;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.result-votes {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.result-bar {
+  height: 10px;
+  background: rgba(16, 185, 129, 0.1);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.result-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #10b981, #14b8a6);
+  border-radius: 5px;
+  transition: width 0.5s ease;
+}
+
+.result-percentage {
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.no-results {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 2rem;
+}
+
+.results-loading {
+  padding: 4rem;
+  text-align: center;
+  color: var(--text-muted);
+}

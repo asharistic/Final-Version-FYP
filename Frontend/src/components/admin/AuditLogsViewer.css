@@ -1,0 +1,102 @@
+.audit-logs-viewer {
+  padding: 0;
+}
+
+.audit-header {
+  margin-bottom: 1.5rem;
+}
+
+.audit-header h2 {
+  color: var(--accent-primary);
+  margin-bottom: 0.5rem;
+}
+
+.audit-header p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.chain-status-card {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+}
+
+.chain-status-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.chain-status-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--accent-primary);
+}
+
+.chain-status-result {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+.chain-status-result.valid {
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.chain-status-result.invalid {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.chain-status-result .status-icon {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.chain-status-result.valid .status-icon {
+  color: #10b981;
+}
+
+.chain-status-result.invalid .status-icon {
+  color: #ef4444;
+}
+
+.audit-logs-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.audit-logs-table th {
+  text-align: left;
+  padding: 1rem;
+  border-bottom: 2px solid var(--border-color);
+  color: var(--accent-primary);
+  font-weight: 600;
+}
+
+.audit-logs-table td {
+  padding: 0.875rem 1rem;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.audit-logs-table .action-type {
+  color: var(--accent-secondary);
+  font-weight: 500;
+}
+
+.audit-logs-table .tx-id {
+  font-family: monospace;
+  font-size: 0.85rem;
+}
+
+.audit-loading {
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-muted);
+}
